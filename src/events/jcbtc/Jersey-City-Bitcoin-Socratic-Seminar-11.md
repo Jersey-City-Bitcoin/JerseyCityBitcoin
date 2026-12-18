@@ -20,6 +20,10 @@ In this classroom style event we will discuss some relevant bitcoin news and how
 
 - TBA
 
+### Slide Deck
+
+<a href="/assets/downloads/presentations/jc-btc-11-2026-09-17.pdf" target="_blank">View Slide Deck</a>
+
 This meetup is designed for bitcoin beginners so don't be shy and please bring your questions!
 
 Reserve your seat on <a href="https://luma.com/user/usr-Mu6rRjVWwUw3XVK" target="_blank">Luma</a>.
