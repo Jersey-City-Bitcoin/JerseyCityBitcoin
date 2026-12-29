@@ -20,6 +20,10 @@ In this classroom style event we will discuss some relevant bitcoin news and how
 
 - TBA
 
+### Slide Deck
+
+<a href="/assets/downloads/presentations/jc-btc-12-2026-10-15.pdf" target="_blank">View Slide Deck</a>
+
 This meetup is designed for bitcoin beginners so don't be shy and please bring your questions!
 
 Reserve your seat on <a href="https://www.meetup.com/jersey-city-bitcoin/events/wflmvtyjcnbtb/" target="_blank">Meetup</a>.
